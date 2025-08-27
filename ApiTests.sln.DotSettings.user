@@ -1,0 +1,10 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=3170d7ea_002D6f66_002D4500_002Daca3_002Df8e5410eb8f1/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="GetEmployees" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::7EA53C7A-B520-4DD5-9233-6AD8536DA263::net9.0::ApiTests.Tests.EmployeeApi.GetEmployees&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::7EA53C7A-B520-4DD5-9233-6AD8536DA263::net9.0::ApiTests.Tests.EmployeeApi.CreateEmployee&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::7EA53C7A-B520-4DD5-9233-6AD8536DA263::net9.0::ApiTests.Tests.EmployeeApi.GetEmployee&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::7EA53C7A-B520-4DD5-9233-6AD8536DA263::net9.0::ApiTests.Tests.EmployeeApi.UpdateEmployee&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit3x::7EA53C7A-B520-4DD5-9233-6AD8536DA263::net9.0::ApiTests.Tests.EmployeeApi.DeleteEmployee&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
